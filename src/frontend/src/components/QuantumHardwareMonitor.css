@@ -1,0 +1,59 @@
+.quantum-hardware-monitor {
+  padding: 20px;
+}
+
+.quantum-hardware-monitor .ant-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.quantum-hardware-monitor .ant-statistic-content {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.quantum-hardware-monitor .ant-table {
+  border-radius: 6px;
+}
+
+.quantum-hardware-monitor .ant-progress-text {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.quantum-hardware-monitor .status-connected {
+  color: #52c41a;
+}
+
+.quantum-hardware-monitor .status-disconnected {
+  color: #f5222d;
+}
+
+.quantum-hardware-monitor .status-maintenance {
+  color: #fa8c16;
+}
+
+.quantum-hardware-monitor .status-busy {
+  color: #1890ff;
+}
+
+.quantum-hardware-monitor .performance-indicator {
+  text-align: center;
+  padding: 20px;
+}
+
+.quantum-hardware-monitor .task-queue {
+  background: #f0f2f5;
+  border-radius: 6px;
+  padding: 16px;
+}
+
+@media (max-width: 768px) {
+  .quantum-hardware-monitor {
+    padding: 10px;
+  }
+  
+  .quantum-hardware-monitor .ant-col {
+    margin-bottom: 16px;
+  }
+}

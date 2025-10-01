@@ -1,0 +1,158 @@
+.app-header {
+  background: rgba(15, 23, 42, 0.95) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #334155;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sidebar-toggle {
+  color: #f8fafc !important;
+  font-size: 16px;
+  border: none;
+  background: transparent !important;
+}
+
+.sidebar-toggle:hover {
+  background: rgba(148, 163, 184, 0.1) !important;
+}
+
+.header-title {
+  display: flex;
+  align-items: center;
+}
+
+.title-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #f8fafc;
+  background: linear-gradient(135deg, #0ea5e9 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.theme-toggle,
+.notification-button,
+.user-menu-button {
+  color: #f8fafc !important;
+  border: none;
+  background: transparent !important;
+}
+
+.theme-toggle:hover,
+.notification-button:hover,
+.user-menu-button:hover {
+  background: rgba(148, 163, 184, 0.1) !important;
+}
+
+.username {
+  color: #f8fafc;
+  font-weight: 500;
+}
+
+/* 通知下拉菜单样式 */
+.notification-dropdown .ant-dropdown-menu {
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid #334155;
+  border-radius: 8px;
+  min-width: 320px;
+}
+
+.notification-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #334155;
+}
+
+.notification-item:last-child {
+  border-bottom: none;
+}
+
+.notification-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #f8fafc;
+  margin-bottom: 4px;
+}
+
+.notification-message {
+  color: #94a3b8;
+  font-size: 0.875rem;
+  margin-bottom: 4px;
+}
+
+.notification-time {
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .app-header {
+    padding: 0 16px;
+  }
+  
+  .title-text {
+    font-size: 1rem;
+  }
+  
+  .username {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-header {
+    padding: 0 12px;
+  }
+  
+  .header-left {
+    gap: 8px;
+  }
+}
+
+/* 无障碍设计 */
+.app-header button:focus {
+  outline: 2px solid #0ea5e9;
+  outline-offset: 2px;
+}
+
+/* 高对比度模式 */
+@media (prefers-contrast: high) {
+  .app-header {
+    background: #000000 !important;
+    border-bottom: 2px solid #ffffff;
+  }
+  
+  .title-text {
+    color: #ffffff;
+    -webkit-text-fill-color: #ffffff;
+  }
+}
+
+/* 减少动画支持 */
+@media (prefers-reduced-motion: reduce) {
+  .app-header {
+    backdrop-filter: none;
+  }
+}

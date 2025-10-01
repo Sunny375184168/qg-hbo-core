@@ -1,0 +1,67 @@
+.performance-optimization-panel {
+  padding: 0;
+}
+
+.performance-optimization-panel .ant-card {
+  margin-bottom: 16px;
+}
+
+.performance-optimization-panel .ant-list-item {
+  padding: 16px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.performance-optimization-panel .ant-list-item:last-child {
+  border-bottom: none;
+}
+
+.performance-optimization-panel .optimization-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.performance-optimization-panel .optimization-progress {
+  margin: 8px 0;
+}
+
+.performance-optimization-panel .strategy-details {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+
+.performance-optimization-panel .auto-optimize-switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 暗色主题支持 */
+.dark .performance-optimization-panel .strategy-details {
+  background: #1f2937;
+  border: 1px solid #374151;
+}
+
+.dark .performance-optimization-panel .ant-list-item {
+  border-bottom-color: #374151;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .performance-optimization-panel .ant-list-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .performance-optimization-panel .ant-list-item-meta {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+  
+  .performance-optimization-panel .ant-list-item-action {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}

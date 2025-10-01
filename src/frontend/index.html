@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QG-HBO 量子健康监控平台</title>
+  <meta name="description" content="量子计算系统健康监控与性能分析平台" />
+  <meta name="keywords" content="量子计算,健康监控,性能分析,系统监控" />
+  <meta name="author" content="QG-HBO Team" />
+  
+  <!-- 无障碍设计支持 -->
+  <meta name="theme-color" content="#0ea5e9" />
+  <meta name="color-scheme" content="dark light" />
+  
+  <!-- 图标 -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  
+  <!-- 字体预加载 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- PWA 支持 -->
+  <link rel="manifest" href="/manifest.json">
+  
+  <!-- 结构化数据 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "QG-HBO 量子健康监控平台",
+    "description": "量子计算系统健康监控与性能分析平台",
+    "applicationCategory": "MonitoringApplication",
+    "operatingSystem": "Web Browser",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  
+  <!-- 无障碍脚本 -->
+  <script>
+  // 高对比度模式检测
+  if (window.matchMedia('(prefers-contrast: high)').matches) {
+    document.body.classList.add('high-contrast');
+  }
+  
+  // 减少动画检测
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.body.classList.add('reduced-motion');
+  }
+  
+  // 暗色模式检测
+  if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    document.body.classList.add('dark-mode');
+  }
+  
+  // 键盘导航支持
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Tab') {
+      document.body.classList.add('keyboard-navigation');
+    }
+  });
+  
+  document.addEventListener('mousedown', function() {
+    document.body.classList.remove('keyboard-navigation');
+  });
+  </script>
+</body>
+</html>

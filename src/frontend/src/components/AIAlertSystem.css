@@ -1,0 +1,83 @@
+.ai-alert-system {
+  padding: 0;
+}
+
+.ai-alert-system .ant-card {
+  margin-bottom: 16px;
+}
+
+.ai-alert-system .ant-list-item {
+  padding: 16px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.ai-alert-system .ant-list-item:last-child {
+  border-bottom: none;
+}
+
+.ai-alert-system .alert-level-critical {
+  background: #fff2f0;
+  border-left: 4px solid #f5222d;
+}
+
+.ai-alert-system .alert-level-warning {
+  background: #fffbe6;
+  border-left: 4px solid #faad14;
+}
+
+.ai-alert-system .alert-level-info {
+  background: #f0f5ff;
+  border-left: 4px solid #1890ff;
+}
+
+.ai-alert-system .prediction-card {
+  transition: all 0.3s ease;
+}
+
+.ai-alert-system .prediction-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 暗色主题支持 */
+.dark .ai-alert-system .alert-level-critical {
+  background: #2a0f0f;
+  border-left-color: #f5222d;
+}
+
+.dark .ai-alert-system .alert-level-warning {
+  background: #2b2111;
+  border-left-color: #faad14;
+}
+
+.dark .ai-alert-system .alert-level-info {
+  background: #111a2c;
+  border-left-color: #1890ff;
+}
+
+.dark .ai-alert-system .ant-list-item {
+  border-bottom-color: #374151;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .ai-alert-system .ant-list-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .ai-alert-system .ant-list-item-meta {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+  
+  .ai-alert-system .ant-list-item-action {
+    width: 100%;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+  
+  .ai-alert-system .ant-list-item-action .ant-btn {
+    flex: 1;
+  }
+}

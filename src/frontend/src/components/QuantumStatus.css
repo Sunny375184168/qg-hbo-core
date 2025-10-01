@@ -1,0 +1,234 @@
+.quantum-status-card {
+  height: 100%;
+  border: 1px solid #334155;
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.quantum-status-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.quantum-status-header .anticon {
+  color: #0ea5e9;
+  font-size: 1.2rem;
+}
+
+.quantum-metrics {
+  margin-bottom: 20px;
+}
+
+.quantum-metric {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 16px;
+  transition: all 0.3s ease;
+}
+
+.quantum-metric:hover {
+  border-color: #0ea5e9;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.metric-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.metric-title {
+  color: #f8fafc;
+  font-size: 0.9rem;
+}
+
+.metric-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.metric-description {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-top: 8px;
+  display: block;
+}
+
+.quantum-operations {
+  margin-top: 20px;
+}
+
+.quantum-operations .ant-typography {
+  color: #f8fafc !important;
+  margin-bottom: 16px !important;
+}
+
+.operations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.operation-item {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 16px;
+  transition: all 0.3s ease;
+}
+
+.operation-item:hover {
+  border-color: #0ea5e9;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.operation-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.operation-info .ant-space {
+  display: flex;
+  align-items: center;
+}
+
+.operation-info .anticon {
+  color: #0ea5e9;
+  font-size: 1rem;
+}
+
+.operation-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.operation-details .ant-progress {
+  flex: 1;
+}
+
+.operation-details .ant-typography {
+  font-size: 0.8rem;
+  color: #94a3b8 !important;
+  min-width: 80px;
+  text-align: right;
+}
+
+.quantum-alert {
+  margin-top: 16px;
+  border: 1px solid;
+  border-radius: 6px;
+}
+
+.quantum-alert.ant-alert-warning {
+  background: rgba(245, 158, 11, 0.1);
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.quantum-alert .ant-alert-message {
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.quantum-alert .ant-alert-description {
+  color: #94a3b8;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .quantum-metrics .ant-col {
+    margin-bottom: 12px;
+  }
+  
+  .operation-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .operation-details {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .operation-details .ant-typography {
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 480px) {
+  .quantum-metric {
+    padding: 12px;
+  }
+  
+  .operation-item {
+    padding: 12px;
+  }
+  
+  .metric-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
+
+/* 无障碍设计 */
+.quantum-metric:focus-within,
+.operation-item:focus-within {
+  outline: 2px solid #0ea5e9;
+  outline-offset: 2px;
+}
+
+/* 高对比度模式 */
+@media (prefers-contrast: high) {
+  .quantum-status-card {
+    border: 2px solid #ffffff;
+    background: #000000;
+  }
+  
+  .quantum-metric,
+  .operation-item {
+    border: 1px solid #ffffff;
+    background: #000000;
+  }
+}
+
+/* 减少动画支持 */
+@media (prefers-reduced-motion: reduce) {
+  .quantum-metric,
+  .operation-item {
+    transition: none;
+  }
+  
+  .quantum-metric:hover,
+  .operation-item:hover {
+    transform: none;
+  }
+}
+
+/* 打印样式 */
+@media print {
+  .quantum-status-card {
+    background: white !important;
+    color: black !important;
+    border: 1px solid #000000 !important;
+  }
+  
+  .quantum-metric,
+  .operation-item {
+    background: #f8f8f8 !important;
+    border: 1px solid #cccccc !important;
+  }
+}

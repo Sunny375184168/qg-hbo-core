@@ -1,0 +1,114 @@
+.dashboard {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.dashboard-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #0ea5e9 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  font-size: 1.1rem;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.metrics-row {
+  margin-bottom: 24px;
+}
+
+.charts-row,
+.status-row {
+  margin-bottom: 24px;
+}
+
+.dashboard-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 10px;
+  }
+  
+  .dashboard-header h1 {
+    font-size: 2rem;
+  }
+  
+  .dashboard-header p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-header h1 {
+    font-size: 1.5rem;
+  }
+  
+  .metrics-row .ant-col,
+  .charts-row .ant-col,
+  .status-row .ant-col {
+    margin-bottom: 16px;
+  }
+}
+
+/* 卡片悬停效果 */
+.dashboard .ant-card {
+  transition: all 0.3s ease;
+  border: 1px solid #334155;
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.dashboard .ant-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  border-color: #0ea5e9;
+}
+
+/* 统计数字动画 */
+.dashboard .ant-statistic-content {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* 无障碍设计 */
+.dashboard .ant-card:focus-within {
+  outline: 2px solid #0ea5e9;
+  outline-offset: 2px;
+}
+
+/* 高对比度模式 */
+@media (prefers-contrast: high) {
+  .dashboard .ant-card {
+    border: 2px solid #ffffff;
+    background: #000000;
+  }
+}
+
+/* 减少动画支持 */
+@media (prefers-reduced-motion: reduce) {
+  .dashboard .ant-card {
+    transition: none;
+  }
+  
+  .dashboard .ant-card:hover {
+    transform: none;
+  }
+}

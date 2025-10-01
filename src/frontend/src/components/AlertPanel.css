@@ -1,0 +1,287 @@
+.alert-panel-card {
+  height: 100%;
+  border: 1px solid #334155;
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.alert-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.alert-panel-header .anticon {
+  color: #0ea5e9;
+  font-size: 1.2rem;
+}
+
+.alert-item {
+  padding: 16px !important;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background: rgba(15, 23, 42, 0.6);
+  transition: all 0.3s ease;
+}
+
+.alert-item:hover {
+  border-color: #0ea5e9;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.alert-item.resolved {
+  opacity: 0.7;
+  background: rgba(16, 185, 129, 0.1);
+}
+
+.alert-content {
+  width: 100%;
+}
+
+.alert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.alert-header .ant-space {
+  display: flex;
+  align-items: center;
+}
+
+.alert-time {
+  font-size: 0.8rem;
+  color: #94a3b8 !important;
+}
+
+.alert-message {
+  color: #cbd5e1 !important;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.alert-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.alert-actions .ant-btn {
+  padding: 0;
+  height: auto;
+  font-size: 0.8rem;
+}
+
+.alert-stats {
+  margin-top: 20px;
+  padding: 16px;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid #334155;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.stat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-item .ant-typography {
+  color: #f8fafc !important;
+  margin: 0 !important;
+}
+
+/* 警报类型样式 */
+.alert-item.error {
+  border-left: 4px solid #ef4444;
+}
+
+.alert-item.warning {
+  border-left: 4px solid #f59e0b;
+}
+
+.alert-item.info {
+  border-left: 4px solid #3b82f6;
+}
+
+.alert-item.success {
+  border-left: 4px solid #10b981;
+}
+
+/* 列表样式定制 */
+.alert-panel-card .ant-list-item {
+  border: none;
+  padding: 0;
+}
+
+.alert-panel-card .ant-list-empty-text {
+  color: #94a3b8;
+  padding: 40px 0;
+}
+
+/* 模态框样式 */
+.alert-panel-card .ant-modal .ant-modal-content {
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid #334155;
+}
+
+.alert-panel-card .ant-modal .ant-modal-header {
+  background: transparent;
+  border-bottom: 1px solid #334155;
+}
+
+.alert-panel-card .ant-modal .ant-modal-title {
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.alert-panel-card .ant-modal .ant-modal-close {
+  color: #94a3b8;
+}
+
+.alert-panel-card .ant-modal .ant-modal-close:hover {
+  color: #f8fafc;
+}
+
+.alert-panel-card .ant-form-item-label > label {
+  color: #f8fafc !important;
+}
+
+.alert-panel-card .ant-input,
+.alert-panel-card .ant-select-selector,
+.alert-panel-card .ant-input-textarea {
+  background: rgba(30, 41, 59, 0.8) !important;
+  border: 1px solid #334155 !important;
+  color: #f8fafc !important;
+}
+
+.alert-panel-card .ant-input:focus,
+.alert-panel-card .ant-select-focused .ant-select-selector,
+.alert-panel-card .ant-input-textarea:focus {
+  border-color: #0ea5e9 !important;
+  box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.2) !important;
+}
+
+.alert-panel-card .ant-input::placeholder,
+.alert-panel-card .ant-select-selection-placeholder {
+  color: #64748b !important;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .alert-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .alert-time {
+    align-self: flex-end;
+  }
+  
+  .alert-stats .ant-space {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .alert-item {
+    padding: 12px !important;
+  }
+  
+  .alert-panel-card .ant-card-extra {
+    display: none;
+  }
+}
+
+/* 无障碍设计 */
+.alert-item:focus-within {
+  outline: 2px solid #0ea5e9;
+  outline-offset: 2px;
+}
+
+.alert-panel-card .ant-btn:focus {
+  outline: 2px solid #0ea5e9;
+  outline-offset: 2px;
+}
+
+/* 高对比度模式 */
+@media (prefers-contrast: high) {
+  .alert-panel-card {
+    border: 2px solid #ffffff;
+    background: #000000;
+  }
+  
+  .alert-item {
+    border: 1px solid #ffffff;
+    background: #000000;
+  }
+  
+  .alert-item.error {
+    border-left: 4px solid #ff0000;
+  }
+  
+  .alert-item.warning {
+    border-left: 4px solid #ffff00;
+  }
+  
+  .alert-item.info {
+    border-left: 4px solid #0000ff;
+  }
+  
+  .alert-item.success {
+    border-left: 4px solid #00ff00;
+  }
+}
+
+/* 减少动画支持 */
+@media (prefers-reduced-motion: reduce) {
+  .alert-item {
+    transition: none;
+  }
+  
+  .alert-item:hover {
+    transform: none;
+  }
+}
+
+/* 打印样式 */
+@media print {
+  .alert-panel-card {
+    background: white !important;
+    color: black !important;
+    border: 1px solid #000000 !important;
+  }
+  
+  .alert-item {
+    background: #f8f8f8 !important;
+    border: 1px solid #cccccc !important;
+  }
+  
+  .alert-item.error {
+    border-left: 4px solid #ff0000;
+  }
+  
+  .alert-item.warning {
+    border-left: 4px solid #ffa500;
+  }
+  
+  .alert-item.info {
+    border-left: 4px solid #0000ff;
+  }
+  
+  .alert-item.success {
+    border-left: 4px solid #008000;
+  }
+}

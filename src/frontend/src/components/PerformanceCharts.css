@@ -1,0 +1,202 @@
+.performance-charts-card {
+  height: 100%;
+  border: 1px solid #334155;
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.performance-charts-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.performance-charts-header .anticon {
+  color: #0ea5e9;
+  font-size: 1.2rem;
+}
+
+.chart-container {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.chart-container:hover {
+  border-color: #0ea5e9;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #334155;
+}
+
+.chart-header .ant-space {
+  display: flex;
+  align-items: center;
+}
+
+.chart-header .ant-typography {
+  color: #f8fafc !important;
+  margin: 0 !important;
+}
+
+.chart-header .anticon {
+  font-size: 1.1rem;
+}
+
+.custom-tooltip {
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid #334155;
+  border-radius: 6px;
+  padding: 12px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.custom-tooltip .ant-typography {
+  color: #f8fafc !important;
+  margin-bottom: 8px !important;
+}
+
+.custom-tooltip div {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin: 2px 0;
+}
+
+/* Recharts 样式定制 */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: #334155;
+}
+
+.recharts-text {
+  fill: #94a3b8;
+  font-size: 12px;
+}
+
+.recharts-line {
+  stroke-width: 2;
+}
+
+.recharts-area {
+  opacity: 0.8;
+}
+
+.recharts-tooltip-wrapper {
+  z-index: 1000;
+}
+
+.recharts-default-tooltip {
+  background: rgba(15, 23, 42, 0.95) !important;
+  border: 1px solid #334155 !important;
+  border-radius: 6px !important;
+  backdrop-filter: blur(10px);
+}
+
+.recharts-tooltip-label {
+  color: #f8fafc !important;
+  font-weight: 600;
+}
+
+.recharts-tooltip-item {
+  color: #94a3b8 !important;
+}
+
+.recharts-tooltip-item-value {
+  color: #f8fafc !important;
+  font-weight: 600;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .chart-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .chart-header .ant-space:last-child {
+    align-self: flex-end;
+  }
+}
+
+@media (max-width: 480px) {
+  .chart-container {
+    padding: 12px;
+  }
+  
+  .performance-charts-card .ant-card-body {
+    padding: 16px;
+  }
+}
+
+/* 无障碍设计 */
+.chart-container:focus-within {
+  outline: 2px solid #0ea5e9;
+  outline-offset: 2px;
+}
+
+/* 高对比度模式 */
+@media (prefers-contrast: high) {
+  .performance-charts-card {
+    border: 2px solid #ffffff;
+    background: #000000;
+  }
+  
+  .chart-container {
+    border: 1px solid #ffffff;
+    background: #000000;
+  }
+  
+  .recharts-cartesian-grid-horizontal line,
+  .recharts-cartesian-grid-vertical line {
+    stroke: #ffffff;
+  }
+  
+  .recharts-text {
+    fill: #ffffff;
+  }
+}
+
+/* 减少动画支持 */
+@media (prefers-reduced-motion: reduce) {
+  .chart-container {
+    transition: none;
+  }
+  
+  .chart-container:hover {
+    transform: none;
+  }
+}
+
+/* 打印样式 */
+@media print {
+  .performance-charts-card {
+    background: white !important;
+    color: black !important;
+    border: 1px solid #000000 !important;
+  }
+  
+  .chart-container {
+    background: #f8f8f8 !important;
+    border: 1px solid #cccccc !important;
+  }
+  
+  .recharts-text {
+    fill: #000000 !important;
+  }
+}
