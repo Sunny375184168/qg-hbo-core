@@ -33,6 +33,11 @@ class QuantumSimulator {
   }
 
   _applyGate(gate, result, circuit) {
+    // 新增退相干噪声处理
+    if (this.noise > 0 && Math.random() < this.noise * 0.5) {
+      result.fidelity *= (1 - this.noise * 2);
+    }
+    
     // 增强的错误处理
     if (gate.type === 'error') {
       const hasHandler = circuit.errorHandlers?.some(h => 
